@@ -12,4 +12,5 @@ Owner: Office Manager. Fictional layout.
 - **Exits:** the front entrance and the marked rear exit by the break room. Keep both clear.
 - **Assembly point** if you evacuate: the imaginary campus sign in the front courtyard.
 - **Staff parking:** rear lot behind Building W (see reference-00-clinic-at-a-glance.md).
-Use the posted safety instructions for fire and evacuation. Alarm codes, keys, and badges: see reference-12-known-gaps.md.
+
+Use the posted safety instructions for fire and evacuation. Alarm codes, keys, and badges: see reference-12-known-gaps.md. Restrooms, and whether supply cabinet S1 is locked or has a key, are not on this map: ask Maya (ext. 205).

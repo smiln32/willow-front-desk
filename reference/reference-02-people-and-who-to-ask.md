@@ -5,6 +5,7 @@ Owner: Office Manager. Extensions are fictional and work only inside this scenar
 Personal cell numbers are not in this folder and are not shared. Never invent one.
 
 ## Directory
+
 | Role and name | Ext. | Owns | Backup |
 |---|---|---|---|
 | Office Manager: Nora Ellis | 203 | Taking patient payments, payroll and pay questions, schedule and time-clock corrections, attendance, benefits and leave, scheduling exceptions, final work authorization | Shift Lead covers day-to-day desk needs but has no extra approval power |
@@ -14,11 +15,13 @@ Personal cell numbers are not in this folder and are not shared. Never invent on
 | Privacy Lead: Avery Reed | 206 | Who may get information, records requests, blue-dot changes, privacy incidents | Office Manager safeguards the request but gets no new disclosure power |
 | Billing Reviewer: Sam Ortiz | 204 | Charges, refunds, payment disputes, late-cancel fees, written price quotes for off-menu items | Office Manager |
 | Systems Support: Theo Grant | 207 | Logins, phones, software, printer, Wi-Fi | Office Manager coordinates downtime |
+
 Treatment team (on the WillowDesk calendar): Priya Nair, RN (aesthetic treatments) and Marcus Doyle, PA-C
 (body contouring), alongside Dr. Brooks and Jordan Wells for weight management. For desk questions about any
 treatment, call the Clinical Lead (ext. 210), not the treating clinician directly, unless a clinician has told you otherwise.
 
 ## Quick "who do I ask?" table
+
 | Question | Go to | If unavailable |
 |---|---|---|
 | Patient feels unwell, medication problem, "is this normal?" | Clinical Lead 210 | Jordan Wells 211, then reference-09-clinical-and-urgent.md |
@@ -39,9 +42,10 @@ treatment, call the Clinical Lead (ext. 210), not the treating clinician directl
 
 ## Coverage
 At opening, Maya confirms who is covering and posts absences on the Operations board before appointments begin.
+If Maya is out, Nora Ellis (ext. 203) is her backup. Who trains you that day is not in this folder: ask Nora.
 If neither the clinician nor a backup clinician is covered, the Office Manager pauses new patient intake until coverage is restored.
 Absence or running late: leave a message in the Operations attendance queue before your shift if you can, and
-tell the Office Manager (ext. 203) when she is reachable. Clock in and out on WillowTime; report a missed entry
+tell the Office Manager (ext. 203) when she is reachable. How to do either from outside the building is not in this folder: ask Nora (ext. 203) while you are in the office. Clock in and out on WillowTime; report a missed entry
 to Nora and never change anyone else's record.
 Breaks: say out loud who is covering; the person accepts before you leave. If your replacement does not
 arrive at shift end, tell Maya, then Nora. Nora names someone or directs a safe closing. Do not just leave.

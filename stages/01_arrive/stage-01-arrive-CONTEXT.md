@@ -17,7 +17,7 @@ Do NOT load: later stages, payment or booking files, or the rest of `reference/`
 1. If a reference input is missing or empty, stop and say which.
 2. Greet them. Ask what they already know or have done so far. If they have already met Maya, clocked in, and toured, skip to the check and point them to `stage-02-people-and-boundaries-CONTEXT.md`.
 3. Give only Block 1 from `../../reference/reference-01-first-day.md`. For time-clock practice, do not require the individual login from Block 3. If they ask who fixes a time-clock error, load `../../reference/reference-02-people-and-who-to-ask.md` and use the owner named there.
-4. Tell them they will not answer phones today, and that payments are not their job: the Office Manager takes them.
+4. Tell them they will not answer phones alone today, and that payments are not their job: the Office Manager takes them.
 5. If you can write files, save a short note to `output/day-one-arrive.md`. If you cannot, say the checkpoint in the chat. Never claim you saved a file you did not save.
 
 ## Outputs

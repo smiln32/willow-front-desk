@@ -4,6 +4,7 @@
 Owner: Systems Support (Theo Grant, ext. 207). Tool names are fictional.
 
 ## Tools
+
 | Tool | What it's for |
 |---|---|
 | WillowTime | Your shifts, clocking in and out, training record |

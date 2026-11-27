@@ -10,13 +10,14 @@ Maya coordinates two 10-minute breaks for a full-day trainee. Reception is never
 ## What you will NOT do today
 Answer phones alone, handle live patient records alone, or close the office.
 Those need a recorded sign-off first (see "Sign-off" below).
+If the phone rings and no signed-off person is at the desk, do not answer it: tell Maya (ext. 205), then Nora (ext. 203). What happens to an unanswered call is not in this folder.
 Taking payments and using WillowPay are not your job, today or later. The Office Manager (Nora Ellis, ext. 203) takes payments.
 Nobody expects you to know everything today.
 
 ## Block 1: Arrive and settle in
 - Meet Maya at reception.
 - Confirm your hours and meal break.
-- Practice clocking in on WillowTime with Maya. Corrections go to the Office Manager.
+- Practice clocking in on WillowTime with Maya. Corrections go to the Office Manager. The exact clock-in steps, and how you clock in before your own login is active (Block 3), are not written in this folder: ask Maya (ext. 205). Never use someone else's login.
 - Put your things in a locker (right hallway, by the break room).
 - Tour the office with reference-03-office-map.md.
 

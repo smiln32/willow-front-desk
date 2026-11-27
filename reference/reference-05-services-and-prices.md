@@ -1,18 +1,21 @@
 > Repo path: `reference/reference-05-services-and-prices.md`
 
 # Services and prices
-Owner: Office Manager. Prices are fictional and were last "verified" November 24, 2026. If a price is not on this page, you do not quote it.
+Owner: Office Manager. Prices are fictional and were last "verified" November 24, 2026. If a price is not on this page, you do not quote it. If a service is not on this page, do not say whether Willow offers it: see reference-12-known-gaps.md.
 Willow is self-pay. Treatment visits are paid in full before treatment. There are no deposits, memberships, financing, payment plans, or automatic charges.
 
 ## Consultations (always the first step for a new patient)
+
 | Visit | Length | Price | What it is |
 |---|---|---|---|
 | Weight-management consultation | 30 min | No charge | A talk with a Weight-Management Clinician about goals and history |
 | Aesthetic consultation | 30 min | No charge | Same, for skin and aesthetic treatments |
 | Body-contouring consultation | 45 min | No charge | Same, for non-surgical body contouring |
+
 No deposit. Treatment is separate. A consultation guarantees no prescription, eligibility, result, or same-day treatment.
 
 ## Treatment and follow-up visits
+
 | Visit | Length | Price | Notes |
 |---|---|---|---|
 | Weight-management follow-up (clinician) | 20 min | $85 | Medication, lab work, and supplements are not included |

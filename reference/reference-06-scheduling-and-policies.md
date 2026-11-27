@@ -4,6 +4,7 @@
 Owner: Office Manager. All terms are fictional Willow policy.
 
 ## At a glance
+
 | Visit | Length | Book with | Before the visit |
 |---|---|---|---|
 | Consultation: weight, aesthetic | 30 min | Matching clinician category (see reference-05-services-and-prices.md) | Arrive 10 min early, photo ID, forms ahead if possible |
@@ -11,6 +12,7 @@ Owner: Office Manager. All terms are fictional Willow policy.
 | Follow-up and treatment visits | see reference-05-services-and-prices.md | Clinician named on the WillowDesk calendar | New patients start with a consultation. Follow-up timing comes from the clinician |
 | Lab visit | not offered | | |
 | Telehealth | not offered | | |
+
 Use the clinician and openings shown on the calendar. Do not guess qualifications or swap clinicians.
 Book only labeled open slots: no shortening, no blocked slots, no double-booking. Reception never double-books. Send any request for one, or any other exception, to Nora Ellis (ext. 203); the folder does not say what she will approve.
 Preparation instructions (fasting, stopping anything, skin prep): the desk never makes them up. Only repeat written instructions from the clinical team,

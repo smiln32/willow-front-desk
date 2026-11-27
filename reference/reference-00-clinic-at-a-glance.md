@@ -14,11 +14,13 @@ number and send it to the Office Manager (ext. 203).
 
 ## Where and when
 Willow Training Campus, Building W, Suite 200. This is an imaginary campus, not a real street address.
+
 | Day | Patients can book/visit | Opening desk shift | Closing desk shift |
 |---|---|---|---|
 | Monday–Thursday | 9:00 a.m.–5:00 p.m. | 8:30 a.m.–1:00 p.m. | 12:30 p.m.–5:30 p.m. |
 | **Friday** | **9:00 a.m.–2:00 p.m.** | 8:30 a.m.–11:30 a.m. | 10:30 a.m.–2:30 p.m. |
 | Saturday–Sunday | Closed | none | none |
+
 The overlap between the two shifts is for handoff: 30 minutes Monday-Thursday and 60 minutes on Friday.
 Your exact shifts are in WillowTime.
 Holiday closures and holiday hours are not in this folder (see reference-12-known-gaps.md).
@@ -38,6 +40,7 @@ Parking permits, tags, or visitor validation are not documented here: ask the Of
 Leah cannot call, message, schedule, or clock anyone in. The real people are in reference-02-people-and-who-to-ask.md.
 
 ## Words you will hear
+
 | Word | Meaning |
 |---|---|
 | WillowTime | Shifts, clock-in/out, training record |
