@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 372" width="1200" height="372" role="img" aria-labelledby="t d">
+  <title id="t">How Leah answers</title>
+  <desc id="d">You ask a question. Leah looks in the reference files. If the answer is in the folder, she answers and names the file she used. If it is not in the folder, she says so and names who to ask. She never guesses. Health comes first: if someone may be unwell, she gives the urgent steps before anything else.</desc>
+  <rect x="4" y="4" width="1192" height="364" rx="22" fill="#F7F2E8" stroke="#E3D9C6" stroke-width="2"/>
+  <text x="600" y="46" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="600" letter-spacing="3" fill="#6B8F71">HOW LEAH ANSWERS</text>
+
+  <g fill="none" stroke="#6B8F71" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M268 168 H316"/>
+    <path d="M306 160 L318 168 L306 176"/>
+    <path d="M606 168 H632 V116 H664"/>
+    <path d="M654 108 L666 116 L654 124"/>
+    <path d="M632 168 V220 H664"/>
+    <path d="M654 212 L666 220 L654 228"/>
+  </g>
+
+  <rect x="36" y="120" width="232" height="96" rx="16" fill="#FFFDF8" stroke="#E3D9C6" stroke-width="2"/>
+  <text x="152" y="162" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#2F4A3A">You ask</text>
+  <text x="152" y="191" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#2F4A3A">a question</text>
+
+  <rect x="322" y="120" width="284" height="96" rx="16" fill="#2F4A3A"/>
+  <text x="464" y="162" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#FFFDF8">Leah looks in the</text>
+  <text x="464" y="191" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#FFFDF8">reference files</text>
+
+  <rect x="670" y="72" width="494" height="88" rx="16" fill="#E6EFE3" stroke="#6B8F71" stroke-width="2"/>
+  <text x="694" y="108" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#2F4A3A">It is in the folder</text>
+  <text x="694" y="138" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" fill="#26362C">She answers and names the file she used.</text>
+
+  <rect x="670" y="176" width="494" height="88" rx="16" fill="#F6E9D3" stroke="#C9A46A" stroke-width="2"/>
+  <text x="694" y="212" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#2F4A3A">It is not in the folder</text>
+  <text x="694" y="242" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" fill="#26362C">She says so and names who to ask. No guessing.</text>
+
+  <rect x="36" y="288" width="1128" height="52" rx="14" fill="#FFFDF8" stroke="#E3D9C6" stroke-width="2"/>
+  <circle cx="68" cy="314" r="13" fill="#C9A46A"/>
+  <path d="M68 306 V322 M60 314 H76" stroke="#FFFDF8" stroke-width="4" stroke-linecap="round"/>
+  <text x="94" y="321" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" fill="#26362C"><tspan font-weight="700" fill="#2F4A3A">Health comes first.</tspan> If someone may be unwell, she gives the urgent steps before anything else.</text>
+</svg>
