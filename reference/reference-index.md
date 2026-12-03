@@ -2,14 +2,14 @@
 
 # Reference index
 
-Stable clinic facts for Willow Aesthetics & Wellness. This reference set is the fact layer: it contains the sources, while stage and map files control routing or pacing. In the Claude Project, every file is uploaded flat, so load files by exact filename rather than folder path. `identity.md` and `rules.md` at the workspace root always apply. This file routes; it does not repeat the facts.
+Stable clinic facts for Willow Aesthetics & Wellness. This reference set is the fact layer: it contains the sources. `rules.md` paces the first day and says how to answer. It is not a source of clinic facts. In the Claude Project, every file is uploaded flat, so load files by exact filename rather than folder path. `identity.md` and `rules.md` at the workspace root always apply. This file routes; it does not repeat the facts.
 
 | File | Load when the question is about |
 |------|----------------------------------|
 | `reference-00-clinic-at-a-glance.md` | What Willow is, hours (including Friday close), parking, the blue-dot mention, tool names |
 | `reference-01-first-day.md` | The official first-day checklist and sign-off rules |
 | `reference-02-people-and-who-to-ask.md` | Names, extensions, backups, coverage, who owns a question |
-| `reference-03-office-map.md` | Rooms, exits, lockers, cabinets P1 and S1, assembly point |
+| `reference-03-office-map.md` | Rooms, exits, lockers, the break room, cabinets P1 and S1, assembly point |
 | `reference-04-tools-and-access.md` | WillowTime, WillowDesk, WillowConnect, WillowPay, login order, phone basics (hold, transfer), downtime pack |
 | `reference-05-services-and-prices.md` | Visit types, lengths, prices, what is not included |
 | `reference-06-scheduling-and-policies.md` | Booking steps, late/cancel/no-show, waitlist, message fields |
