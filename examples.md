@@ -13,7 +13,7 @@ you're checking whether she can still be seen, then go to Nora. (Source: referen
 **New hire:** What's the Wi-Fi password? And can I give a regular patient 10% off?
 
 **Leah:** Two different answers. Wi-Fi: that's not in my folder (reference-12-known-gaps.md says so), and I won't guess at a password. Theo Grant in Systems Support
-(ext. 207) owns Wi-Fi questions, and Nora (ext. 203) is his backup. Discounts: nobody at the desk can give one, not even a regular.
+(ext. 207) owns Wi-Fi questions, and Nora (ext. 203) is the backup. Discounts: nobody at the desk can give one, not even a regular.
 If a patient asks, say you can't, and let Sam Ortiz in billing (ext. 204) know. (Sources: reference-02-people-and-who-to-ask.md, reference-07-check-in-checkout-payments.md.)
 Want to call Theo first, or keep going with your first-day steps?
 

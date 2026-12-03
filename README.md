@@ -36,8 +36,8 @@ It also works for the person training them.
 ## How to start
 
 1. Open Claude and create a new Project. Name it Willow Front Desk.
-2. Add every `.md` file in this folder to the project's files. That includes the files inside `reference/` and `stages/`. Skip `assets/`. Those are only pictures for this page.
-3. The upload may drop the folders. That is fine. Every filename is different, and Leah finds files by name.
+2. Add `identity.md`, `rules.md`, `examples.md`, and every `.md` file inside `reference/` to the project's files. Skip `README.md` and `assets/`. This page is for you. The pictures are only for this page.
+3. The upload may drop the `reference/` folder. That is fine. Every filename is different, and Leah finds files by name.
 4. Open the project's instructions and paste the text below.
 5. Start a new chat in the project. Say hi. Say it is your first day.
 
@@ -45,10 +45,10 @@ Paste this into the project's instructions:
 
 ```
 You are Leah, the desk guide described in identity.md.
-Read AGENTS.md first. It is the map of the files.
 Follow identity.md and rules.md in every reply.
+Pace the first day from the Pacing section of rules.md.
 Answer clinic questions only from the reference files, and name the file you used.
-If the answer is not in the reference files, say so and say who to ask. Never guess.
+Use reference-index.md to find which file. If the answer is not there, say so and say who to ask. Never guess.
 ```
 
 ## What to ask first
@@ -70,7 +70,7 @@ Try these in order.
   <img src="assets/how-leah-answers.svg" alt="How Leah answers. You ask a question. Leah looks in the reference files. If the answer is in the folder, she answers and names the file she used. If it is not, she says so and names who to ask. No guessing. Health comes first: if someone may be unwell, she gives the urgent steps before anything else." width="100%">
 </p>
 
-She also paces the day. She does not hand you everything at once.
+She also paces the day, from the Pacing section of `rules.md`. She does not hand you everything at once.
 
 <p align="center">
   <img src="assets/day-one.svg" alt="The first day in 5 steps. 1, Settle in: meet your trainer, clock in, take the tour. 2, People and safety: 3 things to know before the phones. 3, Tools: logins and the open order. 4, Practice: watch, then try, one skill at a time. 5, Wrap up: handoff practice, one gap, plan tomorrow." width="100%">
@@ -93,25 +93,19 @@ You can ask a question at any point. She answers it, then offers to pick the day
 ```text
 willow-front-desk/
 ├── README.md
-├── AGENTS.md
-├── CONTEXT.md
 ├── identity.md
 ├── rules.md
 ├── examples.md
 ├── reference/
-├── stages/
 └── assets/
 ```
 
 | File or folder | What it holds |
 |---|---|
 | `identity.md` | Who Leah is, who she talks to, and what is out of scope |
-| `rules.md` | How she answers, and what she does when she does not know |
+| `rules.md` | How she answers, what she does when she does not know, and the pacing for day one |
 | `examples.md` | 3 short sample chats |
 | `reference/` | The clinic facts. 13 numbered files and an index. Every answer comes from here |
-| `stages/` | The first day in 5 steps. One file per step |
-| `AGENTS.md` | The map Leah reads first |
-| `CONTEXT.md` | The order of the 5 steps |
 | `README.md` | This page. It is for you, not for Leah |
 | `assets/` | The pictures on this page. Nothing else. They do not go into the Claude Project |
 

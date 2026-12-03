@@ -15,6 +15,7 @@ Owner of this list: Office Manager. For anything not listed here that also isn't
 | Any password, recovery code, or alarm code | Never written here. Theo Grant (207) for accounts; Maya or Nora for building access |
 | Exact clock-in steps in WillowTime, and how to clock in before your own login is active | Maya Chen, ext. 205 |
 | Keys or badge, and whether you receive one | Nora Ellis, ext. 203 |
+| What's inside the break room | Maya Chen, ext. 205 |
 | Staff personal cell numbers | Not shared. Use the directory in reference-02-people-and-who-to-ask.md |
 | Willow's public phone number and a real street address | Nora Ellis, ext. 203 |
 | Discounts or price exceptions of any kind, including who (if anyone) can approve one | The desk cannot grant them. Pass the request to Sam Ortiz, ext. 204 |
