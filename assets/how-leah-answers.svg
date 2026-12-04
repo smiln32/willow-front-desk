@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 372" width="1200" height="372" role="img" aria-labelledby="t d">
   <title id="t">How Leah answers</title>
-  <desc id="d">You ask a question. Leah looks in the reference files. If the answer is in the folder, she answers and names the file she used. If it is not in the folder, she says so and names who to ask. She never guesses. Health comes first: if someone may be unwell, she gives the urgent steps before anything else.</desc>
+  <desc id="d">You ask a question. Leah checks what she has. If she has the answer, she says it in plain words. If she does not, she says so and names who to ask. She never guesses. Health comes first: if someone may be unwell, she gives the urgent steps before anything else.</desc>
   <rect x="4" y="4" width="1192" height="364" rx="22" fill="#F7F2E8" stroke="#E3D9C6" stroke-width="2"/>
   <text x="600" y="46" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="600" letter-spacing="3" fill="#6B8F71">HOW LEAH ANSWERS</text>
 
@@ -18,15 +18,15 @@
   <text x="152" y="191" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#2F4A3A">a question</text>
 
   <rect x="322" y="120" width="284" height="96" rx="16" fill="#2F4A3A"/>
-  <text x="464" y="162" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#FFFDF8">Leah looks in the</text>
-  <text x="464" y="191" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#FFFDF8">reference files</text>
+  <text x="464" y="162" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#FFFDF8">Leah checks</text>
+  <text x="464" y="191" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#FFFDF8">what she has</text>
 
   <rect x="670" y="72" width="494" height="88" rx="16" fill="#E6EFE3" stroke="#6B8F71" stroke-width="2"/>
-  <text x="694" y="108" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#2F4A3A">It is in the folder</text>
-  <text x="694" y="138" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" fill="#26362C">She answers and names the file she used.</text>
+  <text x="694" y="108" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#2F4A3A">She has the answer</text>
+  <text x="694" y="138" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" fill="#26362C">She says it in plain words.</text>
 
   <rect x="670" y="176" width="494" height="88" rx="16" fill="#F6E9D3" stroke="#C9A46A" stroke-width="2"/>
-  <text x="694" y="212" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#2F4A3A">It is not in the folder</text>
+  <text x="694" y="212" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#2F4A3A">She does not have it</text>
   <text x="694" y="242" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" fill="#26362C">She says so and names who to ask. No guessing.</text>
 
   <rect x="36" y="288" width="1128" height="52" rx="14" fill="#FFFDF8" stroke="#E3D9C6" stroke-width="2"/>

@@ -10,14 +10,14 @@ Maya coordinates two 10-minute breaks for a full-day trainee. Reception is never
 ## What you will NOT do today
 Answer phones alone, handle live patient records alone, or close the office.
 Those need a recorded sign-off first (see "Sign-off" below).
-If the phone rings and no signed-off person is at the desk, do not answer it: tell Maya (ext. 205), then Nora (ext. 203). What happens to an unanswered call is not in this folder.
+If the phone rings and no signed-off person is at the desk, do not answer it: tell Maya (ext. 205), then Nora (ext. 203). What happens to an unanswered call is not something you have, so do not guess.
 Taking payments and using WillowPay are not your job, today or later. The Office Manager (Nora Ellis, ext. 203) takes payments.
 Nobody expects you to know everything today.
 
 ## Block 1: Arrive and settle in
 - Meet Maya at reception.
 - Confirm your hours and meal break.
-- Practice clocking in on WillowTime with Maya. Corrections go to the Office Manager. The exact clock-in steps, and how you clock in before your own login is active (Block 3), are not written in this folder: ask Maya (ext. 205). Never use someone else's login.
+- Practice clocking in on WillowTime with Maya. Corrections go to the Office Manager. The exact clock-in steps, and how you clock in before your own login is active (Block 3), are not something you have: ask Maya (ext. 205). Never use someone else's login. Do not call this a block when you say it.
 - Put your things in a locker (right hallway, by the break room).
 - Tour the office with reference-03-office-map.md.
 
@@ -39,7 +39,7 @@ Practice locking your screen.
 
 ## Block 5: Wrap up
 - Do one practice handoff (reference-10-opening-closing-handoff.md).
-- Find one answer in the reference files and one thing the folder does not cover (reference-12-known-gaps.md).
+- Name one question you can answer now, and one question where you know whom to ask. (For you: gaps and owners are listed in reference-12-known-gaps.md. Do not say that filename, or the word "folder.")
 - Review questions with Maya and agree what tomorrow starts with.
 
 ## Sign-off
