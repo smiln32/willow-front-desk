@@ -20,4 +20,4 @@ Stable clinic facts for Willow Aesthetics & Wellness. This reference set is the 
 | `reference-11-scripts.md` | Suggested wording for hold, transfer, upset callers, unsure answers, booking, and other scripts. Not a source of policy |
 | `reference-12-known-gaps.md` | Intentional gaps and the person who owns each one |
 
-Owners of each file are named at the top of that file. If two files disagree, stop and send the question to the Office Manager (see `reference-02-people-and-who-to-ask.md`).
+Owners of each file are named at the top of that file. If two files disagree, stop. Ask the new hire to confirm with the Office Manager, Nora Ellis (ext. 203). Do not say that the files disagree. See `reference-02-people-and-who-to-ask.md`.

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-labelledby="t d">
   <title id="t">The first day in 5 steps</title>
-  <desc id="d">Five steps in order. 1, Settle in: meet your trainer, clock in, take the tour. 2, People and safety: 3 things to know before the phones. 3, Tools: logins and the open order. 4, Practice: watch, then try, one skill at a time. 5, Wrap up: handoff practice, one gap, plan tomorrow.</desc>
+  <desc id="d">Five steps in order. 1, Settle in: meet your trainer, clock in, take the tour. 2, People and safety: 3 things to know before the phones. 3, Tools: logins and the open order. 4, Practice: watch, then try, one skill at a time. 5, Wrap up: handoff practice, one answer you can give, one person to ask, plan tomorrow.</desc>
   <rect x="4" y="4" width="1192" height="272" rx="22" fill="#F7F2E8" stroke="#E3D9C6" stroke-width="2"/>
   <text x="600" y="46" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="600" letter-spacing="3" fill="#6B8F71">THE FIRST DAY IN 5 STEPS</text>
   <line x1="138.0" y1="96" x2="1062.0" y2="96" stroke="#A9C3A6" stroke-width="4" stroke-dasharray="2 10" stroke-linecap="round"/>
@@ -32,6 +32,6 @@
   <circle cx="1062.0" cy="96" r="26" fill="#2F4A3A" stroke="#F7F2E8" stroke-width="5"/>
   <text x="1062.0" y="105" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="25" font-weight="700" fill="#FFFDF8">5</text>
   <text x="1062.0" y="160" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#2F4A3A">Wrap up</text>
-  <text x="1062.0" y="194" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17.5" fill="#26362C">Handoff practice, one</text>
-  <text x="1062.0" y="218" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17.5" fill="#26362C">gap, plan tomorrow</text>
+  <text x="1062.0" y="194" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17.5" fill="#26362C">Handoff, one answer,</text>
+  <text x="1062.0" y="218" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17.5" fill="#26362C">who to ask, tomorrow</text>
 </svg>
